@@ -1,0 +1,10 @@
+vendor
+node_modules
+public/build
+storage/*.key
+.git
+.env
+.phpunit.result.cache
+docker-compose.yml
+Dockerfile
+.dockerignore

@@ -1,5 +1,7 @@
 <?php
 
+
+
 return [
 
     /*
@@ -35,10 +37,7 @@ return [
         ],
     ],
 
-    'workos' => [
-        'client_id' => env('WORKOS_CLIENT_ID'),
-        'secret' => env('WORKOS_API_KEY'),
-        'redirect_url' => env('WORKOS_REDIRECT_URL'),
+    'gemini' => [
+        'key' => env('GEMINI_API_KEY', 'AIzaSyDwyY45nHMIKsQA8fN-0pqf5zEgC6vEd4c'),
     ],
-
 ];
